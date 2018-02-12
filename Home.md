@@ -1,3 +1,5 @@
+[[Python OVBox]]
+
 [ovpCBoxAlgorithmP300SpellerVisualisation.cpp](https://github.com/entrity/P300-Speller-with-Groups-of-Letters/blob/master/cpp-reference/ovpCBoxAlgorithmP300SpellerVisualisation.cpp) has a `process` function:
 
 1. `m_pStimulusSender = TCPTagging::createStimulusSender();`
