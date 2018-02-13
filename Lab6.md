@@ -9,4 +9,14 @@ Further apart, relatively prime frequencies are probably best choice.
 2nd time gave us 0-100 and practically 0-100 for all three training stims. No ability at all.
 3rd time (8,18,32% vs 100%).
 
+### Future Work
+
 Mess with epoching durations?
+
+### Pros and Cons
+
+- little/no training
+- epilepsy danger
+- more degrees of freedom than alpha/beta control
+- faster than p300
+- fewer degrees of freedom than p300
