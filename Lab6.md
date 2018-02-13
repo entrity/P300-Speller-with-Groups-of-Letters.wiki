@@ -6,4 +6,7 @@ Frequencies of flashes: 12,15,7 (so close together, 12 and 15 share a factor, LC
 Further apart, relatively prime frequencies are probably best choice.
 
 1st time gave us ability to turn right and no other abilities (0-100 TP rates and 45-100 TP rate).
-2nd and 3rd time gave us 0-100 and practically 0-100 for all three training stims. No ability at all.
+2nd time gave us 0-100 and practically 0-100 for all three training stims. No ability at all.
+3rd time (8,18,32% vs 100%).
+
+Mess with epoching durations?
