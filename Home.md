@@ -8,10 +8,25 @@
 - (3) Replace `Classifier trainer`
   - takes 2 feature vector inputs
   - saves model weights to file
-- (4) Replace `P300 Speller Visualisation`
-  - 
+- (4) Replace `P300 Speller Visualisation`, `Classifier processor`, and `P300 accumulator`
+  - Inputs: {feature vector, stims from P300 Speller Stimulator and from Target Letter Generation}
 - (4) Use modd'ed `Target Letter Generation` from (1)
 
+## 1.Visualisation
+
+Gets stims from P300 Speller Stimulator and from Target Letter Generation. Shows initial view. Forwards target/nontarget stims.
+
+## 1.Target Letter Generation
+
+Randomly chooses one of the quadrants. Informs the Visualization which quadrant was chosen.
+
+## 3.Classifier Trainer
+
+Syncs up feature vectors with stims. Passes them to lda. Saves coefficients to a file.
+
+## 4.Target Letter Generation
+
+Has a sentence that it's trying to spell. Sends visualisation a stim to indicate the row and column that correspond to the target. (It sends only 1 per target.
 
 # Strategy : Modding P300 Speller Visualisation
 
