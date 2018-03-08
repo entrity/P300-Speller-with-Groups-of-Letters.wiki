@@ -1,3 +1,20 @@
+## Character analysis
+
+```
+ui   cchar dchar  csel  (correct char, discounted correct char, correct selection)
+---- ----- -----  ----
+nwui 9.000 8.333  (27)
+nwui 8.667 6.889  (26)
+nwui 8.667 7.333  (26)
+nwui 9.000 7.444  (27)
+nwui 9.667 9.000  (29)
+base     6    -2  (6)
+base     3   -11  (3)
+base     4    -8  (4)
+base     4    -8  (4)
+base     5    -5  (5)
+```
+
 ## Basic
 
 _on old and new ui using EEG only_
