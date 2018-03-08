@@ -3,11 +3,11 @@
 ```
 ui   cchar dchar  csel  (correct char, discounted correct char, correct selection)
 ---- ----- -----  ----
-nwui 9.000 8.333  (27)
-nwui 8.667 6.889  (26)
-nwui 8.667 7.333  (26)
-nwui 9.000 7.444  (27)
-nwui 9.667 9.000  (29)
+nwui 9.000 7.000  (27)
+nwui 8.667 3.333  (26)
+nwui 8.667 4.667  (26)
+nwui 9.000 4.333  (27)
+nwui 9.667 7.667  (29)
 base     6    -2  (6)
 base     3   -11  (3)
 base     4    -8  (4)
